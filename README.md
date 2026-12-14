@@ -1,66 +1,37 @@
-# ATS CV Checker Bangladesh — Easy CV BD | ATS সিভি চেকার বাংলাদেশ
+# ATS CV Checker Bangladesh — Easy CV BD
 
-**Free ATS CV checker for Bangladesh job seekers.** Check how ATS-friendly your CV/resume is with Easy CV BD, find missing keywords and sections, then improve your CV before applying. Public demo and guide only; no source code, no copied site code.
+অনেক প্রতিষ্ঠান এখন মানুষের পড়ার আগেই **ATS (Applicant Tracking System)** দিয়ে CV scan ও rank করে। Easy CV BD-এর ATS CV Checker-এ আপনার resume upload করে target job অনুযায়ী **ATS score** দেখুন, কোন keyword বা section বাদ পড়েছে জেনে নিন, তারপর live-editable A4 preview-তেই CV ঠিক করে আবার যাচাই করুন।
 
-**বাংলাদেশের চাকরিপ্রার্থীদের জন্য ফ্রি ATS সিভি চেকার।** Easy CV BD দিয়ে আপনার সিভি/রেজুমে কতটা ATS-বান্ধব তা যাচাই করুন, অনুপস্থিত কিওয়ার্ড ও সেকশন খুঁজুন, তারপর আবেদনের আগে সিভি উন্নত করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[ATS score check করুন](https://easycvbd.com/tools/ats-checker.php)**
 
-## Live tool / লাইভ টুল
+## টুলটিতে যা যা আছে
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/tools/ats-checker.php**
+- **CV upload** — PDF, DOCX, PNG বা JPG ফাইল drag করে বা বেছে নিয়ে দেওয়া যায়
+- **Target job title** — কোন পদের জন্য আবেদন করছেন তা নির্দিষ্ট করা যায়
+- **Job description matching** — বিজ্ঞপ্তির JD paste করলে সেই requirement অনুযায়ী CV মিলিয়ে দেখা হয়
+- **ATS Matrix Scan** — এক ক্লিকে score ও diagnostics dashboard তৈরি হয়
+- **Live-editable A4 preview** — ফলাফল দেখে CV-র লেখা সরাসরি সম্পাদনা করে উন্নত করা যায়
+- **Keyword ও section guidance** — summary, skills ও experience-এর দুর্বল জায়গা চিহ্নিত করা সহজ হয়
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## কীভাবে ব্যবহার করবেন
 
-## Features (English)
+1. আপনার CV ফাইল upload করুন।
+2. Target job title লিখে job description paste করুন।
+3. **Run ATS Matrix Scan** চাপুন এবং score ও পরামর্শ দেখুন।
+4. Preview-তে CV ঠিক করে আবার scan চালিয়ে উন্নতি যাচাই করুন।
 
-- Check your CV against ATS (Applicant Tracking System) basics
-- Keyword and section completeness guidance
-- Find weak areas: summary, skills, experience wording
-- Improve your CV before online job applications
-- Pair with Easy CV BD CV maker templates
-- Works on mobile and computer
+## কেন ATS check জরুরি
 
-## ফিচারসমূহ (বাংলা)
+ভালো অভিজ্ঞতা থাকলেও keyword না মিললে বা section অগোছালো হলে CV প্রাথমিক screening-এই বাদ পড়তে পারে। আবেদনের আগে এই যাচাই করলে **ATS friendly CV** পাঠানোর আত্মবিশ্বাস বাড়ে — বিশেষ করে বড় প্রতিষ্ঠান, ব্যাংক ও multinational কোম্পানির online application-এ।
 
-- ATS (Applicant Tracking System) মৌলিক নিয়ম অনুযায়ী সিভি যাচাই
-- কিওয়ার্ড ও সেকশন সম্পূর্ণতার গাইডলাইন
-- দুর্বল জায়গা খুঁজুন: সামারি, দক্ষতা, অভিজ্ঞতার ভাষা
-- অনলাইন চাকরির আবেদনের আগে সিভি উন্নত করুন
-- Easy CV BD সিভি মেকার টেমপ্লেটের সাথে ব্যবহার করুন
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**কোন ফরম্যাটের CV upload করা যাবে?**
+PDF, DOCX, PNG ও JPG — চার ধরনের ফাইলই গ্রহণ করা হয়।
 
-1. Open the live ATS checker. / লাইভ ATS চেকার খুলুন।
-2. Provide your CV content as instructed. / নির্দেশনা অনুযায়ী সিভির কনটেন্ট দিন।
-3. Review the score and suggestions. / স্কোর ও পরামর্শ রিভিউ করুন।
-4. Update your CV and apply with confidence. / সিভি আপডেট করে আত্মবিশ্বাসে আবেদন করুন।
+**Score কম এলে কী করব?**
+JD-র গুরুত্বপূর্ণ keyword ও বাদ পড়া section যোগ করে preview-তে সম্পাদনা করুন, তারপর আবার scan করুন। নতুন করে সাজাতে চাইলে [CV Maker](https://easycvbd.com/resume) ব্যবহার করুন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-ats cv checker bangladesh, ats resume checker, ats score check, resume keyword checker, ats friendly cv, ATS সিভি চেকার, সিভি স্কোর চেক, ATS ফ্রেন্ডলি সিভি, রেজুমে কিওয়ার্ড চেক, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**What is ATS?** Software many companies use to scan and rank CVs before a human reads them.
-
-**Why check my CV?** A keyword-rich, well-structured CV has a better chance of passing ATS screening.
-
-**What do I do after checking?** Fix the suggested sections and keywords, then re-check.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**ATS কী?** অনেক কোম্পানি মানুষের পড়ার আগে সিভি স্ক্যান ও র‍্যাংক করতে যে সফটওয়্যার ব্যবহার করে।
-
-**সিভি চেক করবো কেন?** কিওয়ার্ডসমৃদ্ধ ও সুগঠিত সিভির ATS স্ক্রিনিং পার হওয়ার সম্ভাবনা বেশি।
-
-**চেকের পর কী করবো?** পরামর্শ অনুযায়ী সেকশন ও কিওয়ার্ড ঠিক করে আবার চেক করুন।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — CV, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
